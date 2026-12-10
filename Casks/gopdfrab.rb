@@ -6,25 +6,25 @@ cask "gopdfrab" do
     end
   end
 
-  version "1.8.1"
+  version "1.9.0"
 
   on_macos do
     on_arm do
-      sha256 "134436028015f86130a8f77e0bbd31e7e854c0eb99a45cbf3f66a84669cfc723"
+      sha256 "31f96905f3ae1d3090b1afb3f94be946188d6b79d6888a253d74bde94af77734"
       url "https://github.com/voidrab/gopdfrab/releases/download/v#{version}/gopdfrab_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "b41ace2acdc1cd4c1156de04670b9ddb11bcdb7a5d8867e693620d10cf5cec83"
+      sha256 "a25332df58aa7e22bee252e4bdb3849637ebdee0e669b27d89ea98048b5343f6"
       url "https://github.com/voidrab/gopdfrab/releases/download/v#{version}/gopdfrab_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "8620edad9e6267505a85e07f88607cc9070a5950fe854b1c9bf51e0b7e073685"
+      sha256 "925b6aeb8e099cc8b22b4cce50de5a94d51419478b0ef36871142d7b62f82657"
       url "https://github.com/voidrab/gopdfrab/releases/download/v#{version}/gopdfrab_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "5ff13d11fa684c51786bf8108881fa0842f7f68c9bd85cfb0dc5214ce4e00ca5"
+      sha256 "5c6c7008505d932448814a4d826d53dc202b279aadc7d6ad96e67a2c5e24d9ad"
       url "https://github.com/voidrab/gopdfrab/releases/download/v#{version}/gopdfrab_#{version}_linux_amd64.tar.gz"
     end
   end
